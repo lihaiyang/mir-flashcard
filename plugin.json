@@ -1,0 +1,30 @@
+{
+  "id": "mir-flashcard",
+  "name": "Cards",
+  "version": "0.1.0",
+  "description": "知识卡片 + 间隔重复插件：简化 SM-2 调度、每日到卡投递 Mirai、侧栏卡片面板与 4 个 MCP 工具（新增/到期/看答案/评分），可从 note 的 #card 段落导入。",
+  "author": "MIR Community",
+  "main": "main.js",
+  "mainMain": "main-main.js",
+  "engines": {
+    "mir": ">=0.3.33"
+  },
+  "mcpServers": {
+    "flashcard": {
+      "command": "node",
+      "args": [
+        "${pluginDir}/mcp-server.js"
+      ],
+      "env": {
+        "MIR_FLASHCARD_DATA_DIR": "${pluginDataDir}"
+      },
+      "enabled": true
+    }
+  },
+  "skills": [
+    "skills/flashcard"
+  ],
+  "rules": [
+    "rules/AGENTS.md"
+  ]
+}

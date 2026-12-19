@@ -697,7 +697,7 @@ test('scheduler: 投递失败（ok=false）不算已发，下一轮重试；resp
 // ------------------------------------------------------------------ 路径
 
 test('paths: MIR_FLASHCARD_DATA_DIR / MIR_NOTE_DIR 覆盖与 ~ 展开', () => {
-  const home = '/home/tester';
+  const home = '/tmp/fake-home';
   assert.equal(resolveDataDir({ env: {}, home }), join(home, '.mir', 'mir-flashcard'));
   assert.equal(resolveDataDir({ env: { MIR_FLASHCARD_DATA_DIR: '${pluginDataDir}' }, home }), join(home, '.mir', 'mir-flashcard'));
   assert.equal(resolveNoteDir({ env: {}, home }), join(home, '.mir', 'mir-note'));
